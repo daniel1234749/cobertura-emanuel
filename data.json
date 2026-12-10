@@ -1,5 +1,17 @@
 [
   {
+    "familia": "COMESTIBLES",
+    "codigos": 8800,
+    "productos": "AJI TRITURADO ALICANTE x50gr",
+    "uxb": 12,
+    "sucursal": "Fair",
+    "ventas_30dias": 3.08,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 2,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
     "familia": "JUGUETES",
     "codigos": 469745,
     "productos": "AMETRALLADORA SPECIAL FORCES IMP EMA",
@@ -77,7 +89,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc BRIS",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 5.66,
+    "ventas_30dias": 5.83,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -101,7 +113,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc ETIQ",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 0.41,
+    "ventas_30dias": 0.66,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -113,7 +125,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc FLOR",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 5.08,
+    "ventas_30dias": 5.16,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -125,7 +137,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc JAZM",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 5.08,
+    "ventas_30dias": 5.16,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -138,6 +150,18 @@
     "uxb": 12,
     "sucursal": "Fair",
     "ventas_30dias": 5.41,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 10,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "ART. LIMPIEZA",
+    "codigos": 479552,
+    "productos": "AROMATIZANTE SMELL FRESH x262cc MAGN",
+    "uxb": 12,
+    "sucursal": "Fair",
+    "ventas_30dias": 7.16,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -161,7 +185,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc MILL",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 2.08,
+    "ventas_30dias": 2.25,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -253,13 +277,25 @@
   },
   {
     "familia": "COMESTIBLES",
+    "codigos": 318,
+    "productos": "ARVEJAS INALPA X350G",
+    "uxb": 24,
+    "sucursal": "Fair",
+    "ventas_30dias": 10.75,
+    "stock_actual": -2.75,
+    "stock_centro_distribucion": 280,
+    "dias_cobertura_aprox": -7.7,
+    "estado": "CRITICO (<5% cobertura)"
+  },
+  {
+    "familia": "COMESTIBLES",
     "codigos": 408,
     "productos": "ATUN DESM. BAHIA AC X170g",
     "uxb": 48,
     "sucursal": "Fair",
     "ventas_30dias": 49.81,
     "stock_actual": 0,
-    "stock_centro_distribucion": 54,
+    "stock_centro_distribucion": 49,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -273,6 +309,18 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 1,
     "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "JUGUETES",
+    "codigos": 480039,
+    "productos": "AUTO 8 RUEDAS C/SONIDO POLICE x1Un.",
+    "uxb": 1,
+    "sucursal": "Fair",
+    "ventas_30dias": 34,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 120,
+    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -461,10 +509,10 @@
     "productos": "BIZCOCHUELO RAVANNA VAINILLA 540g",
     "uxb": 6,
     "sucursal": "Fair",
-    "ventas_30dias": 64.83,
-    "stock_actual": -17.83,
-    "stock_centro_distribucion": 170,
-    "dias_cobertura_aprox": -8.3,
+    "ventas_30dias": 65.16,
+    "stock_actual": -18.16,
+    "stock_centro_distribucion": 150,
+    "dias_cobertura_aprox": -8.4,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -485,10 +533,10 @@
     "productos": "BOLSA DE CARBON x8Kg",
     "uxb": 1,
     "sucursal": "Fair",
-    "ventas_30dias": 63,
-    "stock_actual": -15,
+    "ventas_30dias": 66,
+    "stock_actual": -18,
     "stock_centro_distribucion": 50,
-    "dias_cobertura_aprox": -7.1,
+    "dias_cobertura_aprox": -8.2,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -523,7 +571,7 @@
     "sucursal": "Fair",
     "ventas_30dias": 5,
     "stock_actual": 0,
-    "stock_centro_distribucion": 20,
+    "stock_centro_distribucion": 18,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -545,7 +593,7 @@
     "productos": "CAFE LA VIRGINIA INST SUAVE DP X170G",
     "uxb": 10,
     "sucursal": "Fair",
-    "ventas_30dias": 3.4,
+    "ventas_30dias": 3.5,
     "stock_actual": 0,
     "stock_centro_distribucion": 5,
     "dias_cobertura_aprox": 0,
@@ -585,6 +633,42 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 1.07,
     "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 477827,
+    "productos": "CERVEZA BRAHMA LATON x710cc",
+    "uxb": 16,
+    "sucursal": "Fair",
+    "ventas_30dias": 65.25,
+    "stock_actual": -51.12,
+    "stock_centro_distribucion": 48.06,
+    "dias_cobertura_aprox": -23.5,
+    "estado": "CRITICO (<5% cobertura)"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 5114,
+    "productos": "CERVEZA BRAHMA x473ml LATA",
+    "uxb": 24,
+    "sucursal": "Fair",
+    "ventas_30dias": 96.2,
+    "stock_actual": 1.08,
+    "stock_centro_distribucion": 100,
+    "dias_cobertura_aprox": 0.3,
+    "estado": "CRITICO (<5% cobertura)"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 3216,
+    "productos": "CERVEZA STELLA x975ml",
+    "uxb": 12,
+    "sucursal": "Fair",
+    "ventas_30dias": 0.25,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 50,
+    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -665,10 +749,10 @@
     "productos": "CURITAS TRANSPIEL 8u",
     "uxb": 288,
     "sucursal": "Fair",
-    "ventas_30dias": 0.67,
-    "stock_actual": -7.83,
+    "ventas_30dias": 0.78,
+    "stock_actual": -7.94,
     "stock_centro_distribucion": 11,
-    "dias_cobertura_aprox": -350.6,
+    "dias_cobertura_aprox": -305.4,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -677,10 +761,10 @@
     "productos": "DETERGENTE MAGISTRAL VARIOS x500ML",
     "uxb": 20,
     "sucursal": "Fair",
-    "ventas_30dias": 29.65,
-    "stock_actual": -2.45,
+    "ventas_30dias": 30.5,
+    "stock_actual": -3.2,
     "stock_centro_distribucion": 9,
-    "dias_cobertura_aprox": -2.5,
+    "dias_cobertura_aprox": -3.1,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -775,20 +859,8 @@
     "sucursal": "Fair",
     "ventas_30dias": 36.16,
     "stock_actual": 0,
-    "stock_centro_distribucion": 300,
+    "stock_centro_distribucion": 280,
     "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 467138,
-    "productos": "GASEOSA MANAOS x3L COLA",
-    "uxb": 6,
-    "sucursal": "Fair",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 300,
-    "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
   {
@@ -805,38 +877,38 @@
   },
   {
     "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 467135,
-    "productos": "GASEOSA MANAOS x3L NARANJA",
-    "uxb": 6,
-    "sucursal": "Fair",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 120,
-    "dias_cobertura_aprox": "NULL",
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 8953,
-    "productos": "GASEOSA SECCO X3LT LIMA LIMON",
-    "uxb": 6,
-    "sucursal": "Fair",
-    "ventas_30dias": 21.16,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 120,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
     "codigos": 8949,
     "productos": "GASEOSA SECCO X3LT POMELO BCO",
     "uxb": 6,
     "sucursal": "Fair",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 30,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "COMESTIBLES",
+    "codigos": 5971,
+    "productos": "GELATINA DIET RAVANNA 25G CEREZA",
+    "uxb": 12,
+    "sucursal": "Fair",
+    "ventas_30dias": 21,
+    "stock_actual": 1.75,
+    "stock_centro_distribucion": 25,
+    "dias_cobertura_aprox": 2.5,
+    "estado": "ALERTA (<=3 dias)"
+  },
+  {
+    "familia": "COMESTIBLES",
+    "codigos": 1629,
+    "productos": "GELATINA DIET RAVANNA 25G DURAZNO",
+    "uxb": 12,
+    "sucursal": "Fair",
+    "ventas_30dias": 10.33,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 27,
+    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -845,11 +917,23 @@
     "productos": "GELATINA DIET RAVANNA 25G MANZANA",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 10.83,
+    "ventas_30dias": 11.83,
     "stock_actual": 0,
-    "stock_centro_distribucion": 35,
+    "stock_centro_distribucion": 27,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
+  },
+  {
+    "familia": "COMESTIBLES",
+    "codigos": 1627,
+    "productos": "GELATINA RAVANA x40g ANANA",
+    "uxb": 12,
+    "sucursal": "Fair",
+    "ventas_30dias": 22.58,
+    "stock_actual": 1.91,
+    "stock_centro_distribucion": 60,
+    "dias_cobertura_aprox": 2.5,
+    "estado": "ALERTA (<=3 dias)"
   },
   {
     "familia": "COMESTIBLES",
@@ -859,7 +943,7 @@
     "sucursal": "Fair",
     "ventas_30dias": 10.33,
     "stock_actual": 0,
-    "stock_centro_distribucion": 25,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -869,7 +953,7 @@
     "productos": "GELATINA RAVANA x40g MANZANA",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 12.5,
+    "ventas_30dias": 12.66,
     "stock_actual": 0,
     "stock_centro_distribucion": 25,
     "dias_cobertura_aprox": 0,
@@ -883,7 +967,7 @@
     "sucursal": "Fair",
     "ventas_30dias": 12.5,
     "stock_actual": 0,
-    "stock_centro_distribucion": 36,
+    "stock_centro_distribucion": 26,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -895,7 +979,7 @@
     "sucursal": "Fair",
     "ventas_30dias": 11,
     "stock_actual": 0,
-    "stock_centro_distribucion": 28,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -965,11 +1049,11 @@
     "productos": "JABON LIQ HEROE BIO EVOLUTION x800ML",
     "uxb": 15,
     "sucursal": "Fair",
-    "ventas_30dias": 26,
-    "stock_actual": 1.33,
+    "ventas_30dias": 26.26,
+    "stock_actual": 1.06,
     "stock_centro_distribucion": 20,
-    "dias_cobertura_aprox": 1.5,
-    "estado": "ALERTA (<=3 dias)"
+    "dias_cobertura_aprox": 1.2,
+    "estado": "CRITICO (<5% cobertura)"
   },
   {
     "familia": "ART. LIMPIEZA",
@@ -1177,6 +1261,18 @@
   },
   {
     "familia": "COMESTIBLES",
+    "codigos": 471021,
+    "productos": "MIX FINAS HIERBAS ALICANTE x20gr",
+    "uxb": 12,
+    "sucursal": "Fair",
+    "ventas_30dias": 1.5,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 3,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "COMESTIBLES",
     "codigos": 463410,
     "productos": "MIX SEMILLAS P/ENSALADAS ALICANTE x1",
     "uxb": 12,
@@ -1243,7 +1339,7 @@
     "sucursal": "Fair",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 10,
+    "stock_centro_distribucion": 8,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -1301,10 +1397,10 @@
     "productos": "PALILLEROS DISPENSER ZODIACO IBERIA",
     "uxb": 432,
     "sucursal": "Fair",
-    "ventas_30dias": 0.5,
-    "stock_actual": -3.43,
+    "ventas_30dias": 0.56,
+    "stock_actual": -3.49,
     "stock_centro_distribucion": 11.66,
-    "dias_cobertura_aprox": -205.8,
+    "dias_cobertura_aprox": -187,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -1457,10 +1553,10 @@
     "productos": "PURE DE TOMATE LA HUERTA X520g",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 155.66,
-    "stock_actual": 6.16,
-    "stock_centro_distribucion": 292,
-    "dias_cobertura_aprox": 1.2,
+    "ventas_30dias": 160.66,
+    "stock_actual": 1.25,
+    "stock_centro_distribucion": 272,
+    "dias_cobertura_aprox": 0.2,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -1481,9 +1577,9 @@
     "productos": "ROLLO DE COCINA ELEGANTE (930)GIRA.3",
     "uxb": 5,
     "sucursal": "Fair",
-    "ventas_30dias": 35.79,
+    "ventas_30dias": 36.2,
     "stock_actual": 0,
-    "stock_centro_distribucion": 35,
+    "stock_centro_distribucion": 25,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -1495,7 +1591,7 @@
     "sucursal": "Fair",
     "ventas_30dias": 59.75,
     "stock_actual": -2.37,
-    "stock_centro_distribucion": 20,
+    "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": -1.2,
     "estado": "CRITICO (<5% cobertura)"
   },
@@ -1517,11 +1613,11 @@
     "productos": "ROLLO DE COCINA SOL MAYOR X3",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 69.08,
-    "stock_actual": 2.25,
-    "stock_centro_distribucion": 418,
-    "dias_cobertura_aprox": 1,
-    "estado": "CRITICO (<5% cobertura)"
+    "ventas_30dias": 70.83,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 386,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
   },
   {
     "familia": "COMESTIBLES",
@@ -1541,9 +1637,9 @@
     "productos": "SALSA 4 QUESOS ALICANTE x37gr",
     "uxb": 12,
     "sucursal": "Fair",
-    "ventas_30dias": 3.75,
+    "ventas_30dias": 4,
     "stock_actual": 0,
-    "stock_centro_distribucion": 3,
+    "stock_centro_distribucion": 1,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -1565,10 +1661,10 @@
     "productos": "SERVILLETAS ELEGANTE x80u",
     "uxb": 30,
     "sucursal": "Fair",
-    "ventas_30dias": 2.9,
-    "stock_actual": -1.86,
+    "ventas_30dias": 3.03,
+    "stock_actual": -2,
     "stock_centro_distribucion": 43,
-    "dias_cobertura_aprox": -19.2,
+    "dias_cobertura_aprox": -19.8,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -1889,10 +1985,10 @@
     "productos": "TABLETAS FUYI X24UN",
     "uxb": 20,
     "sucursal": "Fair",
-    "ventas_30dias": 17.6,
-    "stock_actual": -77.55,
+    "ventas_30dias": 18.75,
+    "stock_actual": -78.7,
     "stock_centro_distribucion": 9,
-    "dias_cobertura_aprox": -132.2,
+    "dias_cobertura_aprox": -125.9,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -1901,10 +1997,10 @@
     "productos": "TABLETAS RAID X24UN",
     "uxb": 20,
     "sucursal": "Fair",
-    "ventas_30dias": 6.75,
-    "stock_actual": -31.9,
+    "ventas_30dias": 6.85,
+    "stock_actual": -31.95,
     "stock_centro_distribucion": 665,
-    "dias_cobertura_aprox": -141.8,
+    "dias_cobertura_aprox": -139.9,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -1915,9 +2011,33 @@
     "sucursal": "Fair",
     "ventas_30dias": 24,
     "stock_actual": -1.83,
-    "stock_centro_distribucion": 24,
+    "stock_centro_distribucion": 13,
     "dias_cobertura_aprox": -2.3,
     "estado": "CRITICO (<5% cobertura)"
+  },
+  {
+    "familia": "COMESTIBLES",
+    "codigos": 12165,
+    "productos": "TE LA VIRGINIA CHAI x20saq",
+    "uxb": 6,
+    "sucursal": "Fair",
+    "ventas_30dias": 3.16,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 3,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "COMESTIBLES",
+    "codigos": 4300,
+    "productos": "TE LA VIRGINIA FRUTILLA x20saq",
+    "uxb": 6,
+    "sucursal": "Fair",
+    "ventas_30dias": 6,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 4,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
   },
   {
     "familia": "COMESTIBLES",
@@ -1927,7 +2047,7 @@
     "sucursal": "Fair",
     "ventas_30dias": 8.83,
     "stock_actual": 0,
-    "stock_centro_distribucion": 11,
+    "stock_centro_distribucion": 3,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -1937,7 +2057,7 @@
     "productos": "TE LA VIRGINIA ROSA MOSQ/MANZ x20saq",
     "uxb": 6,
     "sucursal": "Fair",
-    "ventas_30dias": 3.16,
+    "ventas_30dias": 3.33,
     "stock_actual": 0,
     "stock_centro_distribucion": 4,
     "dias_cobertura_aprox": 0,
@@ -2033,7 +2153,7 @@
     "productos": "AC ESTRELLA DP X180ML RESTAURACI",
     "uxb": 12,
     "sucursal": "Burzaco",
-    "ventas_30dias": 0.41,
+    "ventas_30dias": 0.5,
     "stock_actual": 0,
     "stock_centro_distribucion": 48,
     "dias_cobertura_aprox": 0,
@@ -2069,21 +2189,9 @@
     "productos": "ADORNO UVAS E/BOLSA IMP-EMA COD XM-2",
     "uxb": 300,
     "sucursal": "Burzaco",
-    "ventas_30dias": 0.01,
+    "ventas_30dias": 0.02,
     "stock_actual": 0,
     "stock_centro_distribucion": 4.8,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 2431,
-    "productos": "AGUA MINERAL MANAOS CORAZON B/S 1.5L",
-    "uxb": 6,
-    "sucursal": "Burzaco",
-    "ventas_30dias": 16.66,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 70,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -2093,7 +2201,7 @@
     "productos": "ALGODON ESTRELLA SUPER 400GR",
     "uxb": 10,
     "sucursal": "Burzaco",
-    "ventas_30dias": 0.2,
+    "ventas_30dias": 0.3,
     "stock_actual": 0,
     "stock_centro_distribucion": 5,
     "dias_cobertura_aprox": 0,
@@ -2119,7 +2227,7 @@
     "sucursal": "Burzaco",
     "ventas_30dias": 6,
     "stock_actual": -95,
-    "stock_centro_distribucion": 300,
+    "stock_centro_distribucion": 260,
     "dias_cobertura_aprox": -475,
     "estado": "CRITICO (<5% cobertura)"
   },
@@ -2141,7 +2249,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc UVA",
     "uxb": 12,
     "sucursal": "Burzaco",
-    "ventas_30dias": 0.08,
+    "ventas_30dias": 0.16,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -2153,11 +2261,11 @@
     "productos": "ARROZ MARIA L.F 500G",
     "uxb": 10,
     "sucursal": "Burzaco",
-    "ventas_30dias": 23.8,
-    "stock_actual": 1.6,
+    "ventas_30dias": 24.4,
+    "stock_actual": 1,
     "stock_centro_distribucion": 160,
-    "dias_cobertura_aprox": 2,
-    "estado": "ALERTA (<=3 dias)"
+    "dias_cobertura_aprox": 1.2,
+    "estado": "CRITICO (<5% cobertura)"
   },
   {
     "familia": "JUGUETES",
@@ -2241,18 +2349,6 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 1.16,
     "dias_cobertura_aprox": "NULL",
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "COMESTIBLES",
-    "codigos": 508,
-    "productos": "BIZCOCHUELO RAVANNA VAINILLA 540g",
-    "uxb": 6,
-    "sucursal": "Burzaco",
-    "ventas_30dias": 21.16,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 170,
-    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -2407,7 +2503,7 @@
     "sucursal": "Burzaco",
     "ventas_30dias": 3.16,
     "stock_actual": 0,
-    "stock_centro_distribucion": 20,
+    "stock_centro_distribucion": 18,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -2417,7 +2513,7 @@
     "productos": "CAMPARI x750cc",
     "uxb": 12,
     "sucursal": "Burzaco",
-    "ventas_30dias": 0.83,
+    "ventas_30dias": 0.91,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -2481,6 +2577,30 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 30000,
     "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 5114,
+    "productos": "CERVEZA BRAHMA x473ml LATA",
+    "uxb": 24,
+    "sucursal": "Burzaco",
+    "ventas_30dias": 39.83,
+    "stock_actual": -3.08,
+    "stock_centro_distribucion": 100,
+    "dias_cobertura_aprox": -2.3,
+    "estado": "CRITICO (<5% cobertura)"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 3216,
+    "productos": "CERVEZA STELLA x975ml",
+    "uxb": 12,
+    "sucursal": "Burzaco",
+    "ventas_30dias": 3.75,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 50,
+    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -2556,6 +2676,18 @@
     "estado": "QUIEBRE"
   },
   {
+    "familia": "PERFUMERIA",
+    "codigos": 466633,
+    "productos": "CREMA DENT.ORAL B ANTI-CARIES x70gr",
+    "uxb": 108,
+    "sucursal": "Burzaco",
+    "ventas_30dias": 2.3,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 52,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
     "familia": "BAZAR",
     "codigos": 479625,
     "productos": "CUBETERA CON CONTENEDOR IMP-E",
@@ -2585,7 +2717,7 @@
     "productos": "CURITAS TRANSPIEL 8u",
     "uxb": 288,
     "sucursal": "Burzaco",
-    "ventas_30dias": 1.18,
+    "ventas_30dias": 1.2,
     "stock_actual": 0,
     "stock_centro_distribucion": 11,
     "dias_cobertura_aprox": 0,
@@ -2635,7 +2767,7 @@
     "sucursal": "Burzaco",
     "ventas_30dias": 14.5,
     "stock_actual": 0,
-    "stock_centro_distribucion": 623,
+    "stock_centro_distribucion": 599,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -2647,7 +2779,7 @@
     "sucursal": "Burzaco",
     "ventas_30dias": 15.16,
     "stock_actual": 0,
-    "stock_centro_distribucion": 96,
+    "stock_centro_distribucion": 72,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -2670,9 +2802,9 @@
     "uxb": 1,
     "sucursal": "Burzaco",
     "ventas_30dias": 12,
-    "stock_actual": -71127,
-    "stock_centro_distribucion": 42272,
-    "dias_cobertura_aprox": -177817.5,
+    "stock_actual": -70527,
+    "stock_centro_distribucion": 41672,
+    "dias_cobertura_aprox": -176317.5,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -2725,25 +2857,13 @@
   },
   {
     "familia": "COMESTIBLES",
-    "codigos": 475811,
-    "productos": "FIDEO SOL PAMPEANO x500g MOSTACHOL",
-    "uxb": 15,
-    "sucursal": "Burzaco",
-    "ventas_30dias": 29.66,
-    "stock_actual": 2.86,
-    "stock_centro_distribucion": 14.93,
-    "dias_cobertura_aprox": 2.9,
-    "estado": "ALERTA (<=3 dias)"
-  },
-  {
-    "familia": "COMESTIBLES",
     "codigos": 475404,
     "productos": "FIDEO SOL PAMPEANO x500g TIRABUZON",
     "uxb": 15,
     "sucursal": "Burzaco",
     "ventas_30dias": 62.53,
     "stock_actual": 1.2,
-    "stock_centro_distribucion": 300,
+    "stock_centro_distribucion": 240,
     "dias_cobertura_aprox": 0.6,
     "estado": "CRITICO (<5% cobertura)"
   },
@@ -2765,11 +2885,11 @@
     "productos": "GALL MEDIA TARDE CLASICA X3UN (315G)",
     "uxb": 14,
     "sucursal": "Burzaco",
-    "ventas_30dias": 61,
-    "stock_actual": 3.07,
-    "stock_centro_distribucion": 357,
-    "dias_cobertura_aprox": 1.5,
-    "estado": "ALERTA (<=3 dias)"
+    "ventas_30dias": 62.92,
+    "stock_actual": 1.14,
+    "stock_centro_distribucion": 229,
+    "dias_cobertura_aprox": 0.5,
+    "estado": "CRITICO (<5% cobertura)"
   },
   {
     "familia": "GALLETITAS",
@@ -2781,18 +2901,6 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 6,
     "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 467138,
-    "productos": "GASEOSA MANAOS x3L COLA",
-    "uxb": 6,
-    "sucursal": "Burzaco",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 300,
-    "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
   {
@@ -2809,38 +2917,14 @@
   },
   {
     "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 467135,
-    "productos": "GASEOSA MANAOS x3L NARANJA",
-    "uxb": 6,
-    "sucursal": "Burzaco",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 120,
-    "dias_cobertura_aprox": "NULL",
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
     "codigos": 481151,
     "productos": "GASEOSA SECCO X3LT LIMON INT",
     "uxb": 6,
     "sucursal": "Burzaco",
     "ventas_30dias": 2.33,
     "stock_actual": 0,
-    "stock_centro_distribucion": 210,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 8949,
-    "productos": "GASEOSA SECCO X3LT POMELO BCO",
-    "uxb": 6,
-    "sucursal": "Burzaco",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
     "stock_centro_distribucion": 30,
-    "dias_cobertura_aprox": "NULL",
+    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -2993,9 +3077,9 @@
     "productos": "KETCHUP HELLMANNS 500G",
     "uxb": 15,
     "sucursal": "Burzaco",
-    "ventas_30dias": 6.06,
+    "ventas_30dias": 6.33,
     "stock_actual": 0,
-    "stock_centro_distribucion": 31,
+    "stock_centro_distribucion": 21,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -3103,7 +3187,7 @@
     "sucursal": "Burzaco",
     "ventas_30dias": 1.85,
     "stock_actual": -7.85,
-    "stock_centro_distribucion": 108.9,
+    "stock_centro_distribucion": 98.9,
     "dias_cobertura_aprox": -127.3,
     "estado": "CRITICO (<5% cobertura)"
   },
@@ -3154,6 +3238,18 @@
     "stock_centro_distribucion": 430,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
+  },
+  {
+    "familia": "COMESTIBLES",
+    "codigos": 2248,
+    "productos": "MAYONESA NATURA SACHET x118gr",
+    "uxb": 20,
+    "sucursal": "Burzaco",
+    "ventas_30dias": 46.1,
+    "stock_actual": 3.9,
+    "stock_centro_distribucion": 72,
+    "dias_cobertura_aprox": 2.5,
+    "estado": "ALERTA (<=3 dias)"
   },
   {
     "familia": "TEXTIL",
@@ -3319,7 +3415,7 @@
     "sucursal": "Burzaco",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 10,
+    "stock_centro_distribucion": 8,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -3537,6 +3633,18 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 13,
     "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "ART. LIMPIEZA",
+    "codigos": 2933,
+    "productos": "ROLLO DE COCINA DICHA 3X40PAÑOS",
+    "uxb": 12,
+    "sucursal": "Burzaco",
+    "ventas_30dias": 10.91,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 44,
+    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -3977,11 +4085,11 @@
     "productos": "TABLETAS FUYI X24UN",
     "uxb": 20,
     "sucursal": "Burzaco",
-    "ventas_30dias": 1.8,
-    "stock_actual": -2,
+    "ventas_30dias": 2.1,
+    "stock_actual": 0,
     "stock_centro_distribucion": 9,
-    "dias_cobertura_aprox": -33.3,
-    "estado": "CRITICO (<5% cobertura)"
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
   },
   {
     "familia": "KIOSKO (OFICINA)",
@@ -3989,10 +4097,10 @@
     "productos": "TABLETAS RAID X12UN",
     "uxb": 20,
     "sucursal": "Burzaco",
-    "ventas_30dias": 6.9,
-    "stock_actual": -4.75,
+    "ventas_30dias": 7.3,
+    "stock_actual": -5.15,
     "stock_centro_distribucion": 408,
-    "dias_cobertura_aprox": -20.7,
+    "dias_cobertura_aprox": -21.2,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -4433,9 +4541,9 @@
     "productos": "VINAGRE MOLTO MANZANA 500ML",
     "uxb": 12,
     "sucursal": "Burzaco",
-    "ventas_30dias": 2.08,
+    "ventas_30dias": 2.16,
     "stock_actual": 0,
-    "stock_centro_distribucion": 13,
+    "stock_centro_distribucion": 8,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -4445,10 +4553,10 @@
     "productos": "VINO EL NAUFRAGO MALBEC X750ML",
     "uxb": 6,
     "sucursal": "Burzaco",
-    "ventas_30dias": 0.83,
-    "stock_actual": -8.33,
-    "stock_centro_distribucion": 144,
-    "dias_cobertura_aprox": -301.1,
+    "ventas_30dias": 1,
+    "stock_actual": -8.5,
+    "stock_centro_distribucion": 139,
+    "dias_cobertura_aprox": -255,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -4505,7 +4613,7 @@
     "productos": "YERBA ROSAMONTE SUAVE X500GR",
     "uxb": 10,
     "sucursal": "Burzaco",
-    "ventas_30dias": 5,
+    "ventas_30dias": 5.09,
     "stock_actual": 0,
     "stock_centro_distribucion": 540.7,
     "dias_cobertura_aprox": 0,
@@ -4536,18 +4644,6 @@
     "estado": "QUIEBRE"
   },
   {
-    "familia": "COMESTIBLES",
-    "codigos": 460667,
-    "productos": "ACEITE CAÑUELAS GIRASOL X5Lt",
-    "uxb": 4,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 21.75,
-    "stock_actual": 1,
-    "stock_centro_distribucion": 20,
-    "dias_cobertura_aprox": 1.4,
-    "estado": "CRITICO (<5% cobertura)"
-  },
-  {
     "familia": "PROD. NAVIDEÑOS",
     "codigos": 477271,
     "productos": "ADORNO UVAS E/BOLSA IMP-EMA COD XM-2",
@@ -4565,33 +4661,9 @@
     "productos": "APLIQUES GLOW SHOW 1UN",
     "uxb": 24,
     "sucursal": "A. Korn",
-    "ventas_30dias": 0.45,
+    "ventas_30dias": 0.29,
     "stock_actual": 0,
     "stock_centro_distribucion": 6,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "PROD. NAVIDEÑOS",
-    "codigos": 477318,
-    "productos": "ARBOL BLANCO 60cm IMP-EMA COD XMD-23",
-    "uxb": 1,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 300,
-    "dias_cobertura_aprox": "NULL",
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "PROD. NAVIDEÑOS",
-    "codigos": 477310,
-    "productos": "ARBOL NEVADO 120cm IMP-EMA COD XMD-2",
-    "uxb": 1,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 2,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 372,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -4601,10 +4673,10 @@
     "productos": "ARBOLITO NAVIDEÑO 27CM XMD-23008 IMP",
     "uxb": 1,
     "sucursal": "A. Korn",
-    "ventas_30dias": 23,
-    "stock_actual": -28,
-    "stock_centro_distribucion": 5400,
-    "dias_cobertura_aprox": -36.5,
+    "ventas_30dias": 24,
+    "stock_actual": -21,
+    "stock_centro_distribucion": 5390,
+    "dias_cobertura_aprox": -26.3,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -4613,7 +4685,7 @@
     "productos": "AROMATIZANTE SMELL FRESH AMORE x262c",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 1.91,
+    "ventas_30dias": 1.83,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -4637,7 +4709,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc BEBE",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 1.16,
+    "ventas_30dias": 1,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -4649,7 +4721,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc CHIC",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 5.66,
+    "ventas_30dias": 5.41,
     "stock_actual": 0,
     "stock_centro_distribucion": 10.25,
     "dias_cobertura_aprox": 0,
@@ -4685,7 +4757,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc JAZM",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 1,
+    "ventas_30dias": 0.91,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -4745,10 +4817,10 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc NJA/",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 0.08,
+    "ventas_30dias": 0,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
-    "dias_cobertura_aprox": 0,
+    "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
   {
@@ -4757,7 +4829,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc ORGU",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 1.25,
+    "ventas_30dias": 1,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -4781,7 +4853,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc PATI",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 1.83,
+    "ventas_30dias": 1.75,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -4793,7 +4865,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc PAUL",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 1.58,
+    "ventas_30dias": 1.5,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -4805,7 +4877,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc ROSA",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 3.25,
+    "ventas_30dias": 3.33,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
     "dias_cobertura_aprox": 0,
@@ -4992,18 +5064,6 @@
     "estado": "QUIEBRE"
   },
   {
-    "familia": "PROD. NAVIDEÑOS",
-    "codigos": 477302,
-    "productos": "BOA LISA GRANDE IMP-EMA COD XM217",
-    "uxb": 50,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 0.96,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 371.44,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
     "familia": "KIOSKO (OFICINA)",
     "codigos": 477727,
     "productos": "BOLSA DE CARBON x8Kg",
@@ -5100,6 +5160,18 @@
     "estado": "QUIEBRE"
   },
   {
+    "familia": "COMESTIBLES",
+    "codigos": 626,
+    "productos": "CAFE LA VIRGINIA SUAVE FSCO X50G",
+    "uxb": 6,
+    "sucursal": "A. Korn",
+    "ventas_30dias": 8.83,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 6,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
     "familia": "BAZAR",
     "codigos": 477574,
     "productos": "CARAMELERA CLERMONT IMP-E x1Un.",
@@ -5124,12 +5196,36 @@
     "estado": "QUIEBRE"
   },
   {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 5114,
+    "productos": "CERVEZA BRAHMA x473ml LATA",
+    "uxb": 24,
+    "sucursal": "A. Korn",
+    "ventas_30dias": 71.91,
+    "stock_actual": -25.16,
+    "stock_centro_distribucion": 100,
+    "dias_cobertura_aprox": -10.5,
+    "estado": "CRITICO (<5% cobertura)"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 3216,
+    "productos": "CERVEZA STELLA x975ml",
+    "uxb": 12,
+    "sucursal": "A. Korn",
+    "ventas_30dias": 0.25,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 50,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
     "familia": "COMESTIBLES",
     "codigos": 6972,
     "productos": "CHOCLO BAHIA E/GRANO X280GR",
     "uxb": 24,
     "sucursal": "A. Korn",
-    "ventas_30dias": 5.45,
+    "ventas_30dias": 5.08,
     "stock_actual": 0,
     "stock_centro_distribucion": 11,
     "dias_cobertura_aprox": 0,
@@ -5205,18 +5301,6 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 11,
     "dias_cobertura_aprox": "NULL",
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "PERFUMERIA",
-    "codigos": 466633,
-    "productos": "CREMA DENT.ORAL B ANTI-CARIES x70gr",
-    "uxb": 108,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 2.67,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 52,
-    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -5393,7 +5477,7 @@
     "productos": "FILTRO PAPEL 40U LVIRGINIA",
     "uxb": 10,
     "sucursal": "A. Korn",
-    "ventas_30dias": 0.5,
+    "ventas_30dias": 0.4,
     "stock_actual": 0,
     "stock_centro_distribucion": 3,
     "dias_cobertura_aprox": 0,
@@ -5401,13 +5485,13 @@
   },
   {
     "familia": "GALLETITAS",
-    "codigos": 6425,
-    "productos": "GALL FRUTIGRAN C/CHIPS CHOCOL x255gr",
-    "uxb": 24,
+    "codigos": 2660,
+    "productos": "GALL FUTURO MINI PEPAS 150G",
+    "uxb": 28,
     "sucursal": "A. Korn",
-    "ventas_30dias": 3.45,
+    "ventas_30dias": 11.25,
     "stock_actual": 0,
-    "stock_centro_distribucion": 4,
+    "stock_centro_distribucion": 15,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -5417,7 +5501,7 @@
     "productos": "GALL OBLEA OBLITA X100g FRUTILLA",
     "uxb": 48,
     "sucursal": "A. Korn",
-    "ventas_30dias": 8.85,
+    "ventas_30dias": 8.39,
     "stock_actual": 0,
     "stock_centro_distribucion": 16,
     "dias_cobertura_aprox": 0,
@@ -5429,7 +5513,7 @@
     "productos": "GALL OBLEA OBLITA X100g LIMON",
     "uxb": 48,
     "sucursal": "A. Korn",
-    "ventas_30dias": 2.37,
+    "ventas_30dias": 2.25,
     "stock_actual": 0,
     "stock_centro_distribucion": 12,
     "dias_cobertura_aprox": 0,
@@ -5441,23 +5525,35 @@
     "productos": "GALL OBLEA OBLITA X50G FRUTILLA",
     "uxb": 48,
     "sucursal": "A. Korn",
-    "ventas_30dias": 2.87,
+    "ventas_30dias": 2.72,
     "stock_actual": 0,
     "stock_centro_distribucion": 15,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 467138,
-    "productos": "GASEOSA MANAOS x3L COLA",
+    "familia": "GALLETITAS",
+    "codigos": 12224,
+    "productos": "GALL SOLITAS DULC NUMEROS C/FORM 400",
+    "uxb": 10,
+    "sucursal": "A. Korn",
+    "ventas_30dias": 10.6,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 14,
+    "dias_cobertura_aprox": 0,
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "GALLETITAS",
+    "codigos": 3191,
+    "productos": "GALL SOLITAS SIN SAL BOLSA 500G",
     "uxb": 6,
     "sucursal": "A. Korn",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 300,
-    "dias_cobertura_aprox": "NULL",
-    "estado": "QUIEBRE"
+    "ventas_30dias": 23.33,
+    "stock_actual": 2,
+    "stock_centro_distribucion": 31,
+    "dias_cobertura_aprox": 2.6,
+    "estado": "ALERTA (<=3 dias)"
   },
   {
     "familia": "BEBIDAS S/ALCOHOL",
@@ -5472,50 +5568,14 @@
     "estado": "QUIEBRE"
   },
   {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 467135,
-    "productos": "GASEOSA MANAOS x3L NARANJA",
-    "uxb": 6,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 1,
-    "stock_actual": -1,
-    "stock_centro_distribucion": 120,
-    "dias_cobertura_aprox": -30,
-    "estado": "CRITICO (<5% cobertura)"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 8953,
-    "productos": "GASEOSA SECCO X3LT LIMA LIMON",
-    "uxb": 6,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 88.5,
-    "stock_actual": 3,
-    "stock_centro_distribucion": 120,
-    "dias_cobertura_aprox": 1,
-    "estado": "CRITICO (<5% cobertura)"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 8950,
-    "productos": "GASEOSA SECCO X3LT NARANJA",
-    "uxb": 6,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 41,
-    "stock_actual": -1,
-    "stock_centro_distribucion": 20,
-    "dias_cobertura_aprox": -0.7,
-    "estado": "CRITICO (<5% cobertura)"
-  },
-  {
     "familia": "COMESTIBLES",
     "codigos": 1636,
     "productos": "GELATINA RAVANA x40g NARANJA",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 8.5,
+    "ventas_30dias": 8.41,
     "stock_actual": 0,
-    "stock_centro_distribucion": 36,
+    "stock_centro_distribucion": 26,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -5525,8 +5585,8 @@
     "productos": "GUIRNALDA BRILLOSA SIMPLE IMP-EMA CO",
     "uxb": 1,
     "sucursal": "A. Korn",
-    "ventas_30dias": 49,
-    "stock_actual": -49,
+    "ventas_30dias": 66,
+    "stock_actual": -66,
     "stock_centro_distribucion": 3000,
     "dias_cobertura_aprox": -30,
     "estado": "CRITICO (<5% cobertura)"
@@ -5568,6 +5628,18 @@
     "estado": "QUIEBRE"
   },
   {
+    "familia": "COMESTIBLES",
+    "codigos": 465534,
+    "productos": "HARINA DE MAIZ COC.RAPIDA MONEDA x50",
+    "uxb": 10,
+    "sucursal": "A. Korn",
+    "ventas_30dias": 33.79,
+    "stock_actual": 1.5,
+    "stock_centro_distribucion": 513.5,
+    "dias_cobertura_aprox": 1.3,
+    "estado": "CRITICO (<5% cobertura)"
+  },
+  {
     "familia": "BAZAR",
     "codigos": 466398,
     "productos": "HELADORA x6 STAR COMPANY",
@@ -5590,30 +5662,6 @@
     "stock_centro_distribucion": 40,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
-  },
-  {
-    "familia": "ART. LIMPIEZA",
-    "codigos": 467224,
-    "productos": "INSECTICIDA ESCUDO MMM X 360CC",
-    "uxb": 12,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 17.33,
-    "stock_actual": -3.83,
-    "stock_centro_distribucion": 174,
-    "dias_cobertura_aprox": -6.6,
-    "estado": "CRITICO (<5% cobertura)"
-  },
-  {
-    "familia": "PERFUMERIA",
-    "codigos": 1767,
-    "productos": "JABON TOC.DOVE ORIGINAL CREM x90gr",
-    "uxb": 60,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 31.08,
-    "stock_actual": 1.13,
-    "stock_centro_distribucion": 15,
-    "dias_cobertura_aprox": 1.1,
-    "estado": "CRITICO (<5% cobertura)"
   },
   {
     "familia": "COMESTIBLES",
@@ -5718,9 +5766,9 @@
     "uxb": 12,
     "sucursal": "A. Korn",
     "ventas_30dias": 4.83,
-    "stock_actual": -2,
+    "stock_actual": -2.16,
     "stock_centro_distribucion": 83,
-    "dias_cobertura_aprox": -12.4,
+    "dias_cobertura_aprox": -13.4,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -5777,10 +5825,10 @@
     "productos": "LIMP. LIQ CIF BAÑO BIO/ULTR DP 450CC",
     "uxb": 15,
     "sucursal": "A. Korn",
-    "ventas_30dias": 1.33,
+    "ventas_30dias": 1.2,
     "stock_actual": -2.53,
     "stock_centro_distribucion": 80,
-    "dias_cobertura_aprox": -57.1,
+    "dias_cobertura_aprox": -63.2,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -6133,18 +6181,6 @@
   },
   {
     "familia": "PERFUMERIA",
-    "codigos": 1202,
-    "productos": "PAÑUELOS ELEGANTE 6X10U",
-    "uxb": 30,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 2.33,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 40,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "PERFUMERIA",
     "codigos": 465244,
     "productos": "PEINE SOY LUNA DSL5154",
     "uxb": 1,
@@ -6313,18 +6349,6 @@
   },
   {
     "familia": "COMESTIBLES",
-    "codigos": 2843,
-    "productos": "PURE DE TOMATE LA HUERTA X520g",
-    "uxb": 12,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 81.08,
-    "stock_actual": -1.16,
-    "stock_centro_distribucion": 292,
-    "dias_cobertura_aprox": -0.4,
-    "estado": "CRITICO (<5% cobertura)"
-  },
-  {
-    "familia": "COMESTIBLES",
     "codigos": 477820,
     "productos": "PURE DE TOMATE VIGENTE x520g",
     "uxb": 12,
@@ -6334,18 +6358,6 @@
     "stock_centro_distribucion": 1.08,
     "dias_cobertura_aprox": -18,
     "estado": "CRITICO (<5% cobertura)"
-  },
-  {
-    "familia": "PERFUMERIA",
-    "codigos": 12394,
-    "productos": "REPELENTE INSECT FREE AER X150ml",
-    "uxb": 24,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 0.33,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 124,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
   },
   {
     "familia": "LIBRERIA",
@@ -6373,23 +6385,11 @@
   },
   {
     "familia": "ART. LIMPIEZA",
-    "codigos": 468436,
-    "productos": "ROLLO DE COCINA CAUTIVA 3X120 PAÑOS",
-    "uxb": 8,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 22.37,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 70,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "ART. LIMPIEZA",
     "codigos": 12214,
     "productos": "ROLLO DE COCINA ELEGANTE PREM 3X120P",
     "uxb": 4,
     "sucursal": "A. Korn",
-    "ventas_30dias": 20.75,
+    "ventas_30dias": 20.5,
     "stock_actual": 0,
     "stock_centro_distribucion": 24,
     "dias_cobertura_aprox": 0,
@@ -6401,9 +6401,9 @@
     "productos": "SAL FINA COLOSAL x500g",
     "uxb": 20,
     "sucursal": "A. Korn",
-    "ventas_30dias": 40.2,
-    "stock_actual": 2.85,
-    "stock_centro_distribucion": 300,
+    "ventas_30dias": 40,
+    "stock_actual": 2.8,
+    "stock_centro_distribucion": 270,
     "dias_cobertura_aprox": 2.1,
     "estado": "ALERTA (<=3 dias)"
   },
@@ -6429,6 +6429,18 @@
     "stock_actual": 0,
     "stock_centro_distribucion": 8,
     "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "JUGUETES",
+    "codigos": 474734,
+    "productos": "SET BELLEZA FASHION GIRL C/UÑAS IMP-",
+    "uxb": 1,
+    "sucursal": "A. Korn",
+    "ventas_30dias": 3,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 51,
+    "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
   {
@@ -6714,9 +6726,9 @@
     "uxb": 12,
     "sucursal": "A. Korn",
     "ventas_30dias": 0.66,
-    "stock_actual": -1.08,
+    "stock_actual": -1.16,
     "stock_centro_distribucion": 8,
-    "dias_cobertura_aprox": -49.1,
+    "dias_cobertura_aprox": -52.7,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -7045,54 +7057,6 @@
   },
   {
     "familia": "COMESTIBLES",
-    "codigos": 7045,
-    "productos": "VINAGRE MAROLIO ALCOHOL 500ML",
-    "uxb": 12,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 24.66,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 226,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "COMESTIBLES",
-    "codigos": 3563,
-    "productos": "VINAGRE MAROLIO ALCOHOL x1lt",
-    "uxb": 12,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 26.25,
-    "stock_actual": 1,
-    "stock_centro_distribucion": 129,
-    "dias_cobertura_aprox": 1.1,
-    "estado": "CRITICO (<5% cobertura)"
-  },
-  {
-    "familia": "COMESTIBLES",
-    "codigos": 10806,
-    "productos": "VINAGRE MAROLIO MANZANA x500ml",
-    "uxb": 12,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 3.5,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 29,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "COMESTIBLES",
-    "codigos": 10515,
-    "productos": "VINAGRE MOLTO MANZANA 500ML",
-    "uxb": 12,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 3.83,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 13,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "COMESTIBLES",
     "codigos": 11332,
     "productos": "VINAGRE SILVA MANZANA X960cc",
     "uxb": 8,
@@ -7109,10 +7073,10 @@
     "productos": "VINO ESTANCIA MENDOZA BIVAR X750ML C",
     "uxb": 6,
     "sucursal": "A. Korn",
-    "ventas_30dias": 10.33,
-    "stock_actual": -12,
+    "ventas_30dias": 9.16,
+    "stock_actual": -7.33,
     "stock_centro_distribucion": 29,
-    "dias_cobertura_aprox": -34.8,
+    "dias_cobertura_aprox": -24,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -7122,9 +7086,9 @@
     "uxb": 6,
     "sucursal": "A. Korn",
     "ventas_30dias": 48,
-    "stock_actual": -1.66,
-    "stock_centro_distribucion": 250,
-    "dias_cobertura_aprox": -1,
+    "stock_actual": -3.66,
+    "stock_centro_distribucion": 230,
+    "dias_cobertura_aprox": -2.3,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -7133,7 +7097,7 @@
     "productos": "VINO VIÑAS RIOJANAS TTB TINTO 1LT",
     "uxb": 12,
     "sucursal": "A. Korn",
-    "ventas_30dias": 4.41,
+    "ventas_30dias": 4.5,
     "stock_actual": 0,
     "stock_centro_distribucion": 1439.25,
     "dias_cobertura_aprox": 0,
@@ -7145,7 +7109,7 @@
     "productos": "YERBA ANDRESITO TRAD x2kg",
     "uxb": 5,
     "sucursal": "A. Korn",
-    "ventas_30dias": 7.4,
+    "ventas_30dias": 7,
     "stock_actual": 0,
     "stock_centro_distribucion": 109.8,
     "dias_cobertura_aprox": 0,
@@ -7164,24 +7128,12 @@
     "estado": "QUIEBRE"
   },
   {
-    "familia": "COMESTIBLES",
-    "codigos": 8524,
-    "productos": "YERBA LA HOJA X1KG",
-    "uxb": 10,
-    "sucursal": "A. Korn",
-    "ventas_30dias": 9.1,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 187.3,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
     "familia": "PROD. NAVIDEÑOS",
     "codigos": 477271,
     "productos": "ADORNO UVAS E/BOLSA IMP-EMA COD XM-2",
     "uxb": 300,
     "sucursal": "Tucumán",
-    "ventas_30dias": 0.04,
+    "ventas_30dias": 0.05,
     "stock_actual": 0,
     "stock_centro_distribucion": 4.8,
     "dias_cobertura_aprox": 0,
@@ -7195,7 +7147,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 120,
+    "stock_centro_distribucion": 100,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -7207,7 +7159,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 2016,
+    "stock_centro_distribucion": 1848,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -7219,19 +7171,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 70,
-    "dias_cobertura_aprox": "NULL",
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 2777,
-    "productos": "AGUA SAB. PLACER X1.5LT NARANJA",
-    "uxb": 6,
-    "sucursal": "Tucumán",
-    "ventas_30dias": 0,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 84,
+    "stock_centro_distribucion": 32,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -7243,7 +7183,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 35,
+    "stock_centro_distribucion": 25,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -7255,7 +7195,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 5.04,
     "stock_actual": 0,
-    "stock_centro_distribucion": 30,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -7267,7 +7207,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 12,
+    "stock_centro_distribucion": 9,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -7337,7 +7277,7 @@
     "productos": "AROMATIZANTE SMELL FRESH x262cc CHIC",
     "uxb": 12,
     "sucursal": "Tucumán",
-    "ventas_30dias": 1.33,
+    "ventas_30dias": 1.41,
     "stock_actual": 0,
     "stock_centro_distribucion": 10.25,
     "dias_cobertura_aprox": 0,
@@ -7472,6 +7412,18 @@
     "ventas_30dias": 0,
     "stock_actual": 0,
     "stock_centro_distribucion": 10,
+    "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "COMESTIBLES",
+    "codigos": 318,
+    "productos": "ARVEJAS INALPA X350G",
+    "uxb": 24,
+    "sucursal": "Tucumán",
+    "ventas_30dias": 0,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 280,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -7735,7 +7687,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 20,
+    "stock_centro_distribucion": 18,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -7769,7 +7721,7 @@
     "productos": "CAFE LA VIRGINIA INST SUAVE 36 X1.7G",
     "uxb": 6,
     "sucursal": "Tucumán",
-    "ventas_30dias": 0.16,
+    "ventas_30dias": 0.33,
     "stock_actual": 0,
     "stock_centro_distribucion": 4,
     "dias_cobertura_aprox": 0,
@@ -7825,6 +7777,18 @@
   },
   {
     "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 477827,
+    "productos": "CERVEZA BRAHMA LATON x710cc",
+    "uxb": 16,
+    "sucursal": "Tucumán",
+    "ventas_30dias": 0,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 48.06,
+    "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
     "codigos": 561,
     "productos": "CERVEZA BRAHMA X1LT",
     "uxb": 12,
@@ -7836,14 +7800,38 @@
     "estado": "QUIEBRE"
   },
   {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 5114,
+    "productos": "CERVEZA BRAHMA x473ml LATA",
+    "uxb": 24,
+    "sucursal": "Tucumán",
+    "ventas_30dias": 0,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 100,
+    "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
+    "familia": "BEBIDAS CON ALCOHOL",
+    "codigos": 3216,
+    "productos": "CERVEZA STELLA x975ml",
+    "uxb": 12,
+    "sucursal": "Tucumán",
+    "ventas_30dias": 0,
+    "stock_actual": 0,
+    "stock_centro_distribucion": 50,
+    "dias_cobertura_aprox": "NULL",
+    "estado": "QUIEBRE"
+  },
+  {
     "familia": "COMESTIBLES",
     "codigos": 1025,
     "productos": "COMINO MOLIDO ALICANTE x50gr",
     "uxb": 12,
     "sucursal": "Tucumán",
-    "ventas_30dias": 1.5,
+    "ventas_30dias": 1.58,
     "stock_actual": 0,
-    "stock_centro_distribucion": 4,
+    "stock_centro_distribucion": 2,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -7987,7 +7975,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0.58,
     "stock_actual": 0,
-    "stock_centro_distribucion": 69,
+    "stock_centro_distribucion": 67,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8023,7 +8011,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 4.33,
     "stock_actual": 0,
-    "stock_centro_distribucion": 300,
+    "stock_centro_distribucion": 280,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8035,7 +8023,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 26,
+    "stock_centro_distribucion": 25,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8047,7 +8035,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 1.59,
     "stock_actual": 0,
-    "stock_centro_distribucion": 18,
+    "stock_centro_distribucion": 14,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8059,7 +8047,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 57,
+    "stock_centro_distribucion": 54,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8071,7 +8059,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 880.16,
+    "stock_centro_distribucion": 800.16,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8113,26 +8101,14 @@
   },
   {
     "familia": "BEBIDAS S/ALCOHOL",
-    "codigos": 8953,
-    "productos": "GASEOSA SECCO X3LT LIMA LIMON",
-    "uxb": 6,
-    "sucursal": "Tucumán",
-    "ventas_30dias": 227.83,
-    "stock_actual": 0,
-    "stock_centro_distribucion": 120,
-    "dias_cobertura_aprox": 0,
-    "estado": "QUIEBRE"
-  },
-  {
-    "familia": "BEBIDAS S/ALCOHOL",
     "codigos": 481151,
     "productos": "GASEOSA SECCO X3LT LIMON INT",
     "uxb": 6,
     "sucursal": "Tucumán",
-    "ventas_30dias": 187.33,
-    "stock_actual": 2.83,
-    "stock_centro_distribucion": 210,
-    "dias_cobertura_aprox": 0.5,
+    "ventas_30dias": 187.83,
+    "stock_actual": 2.33,
+    "stock_centro_distribucion": 30,
+    "dias_cobertura_aprox": 0.4,
     "estado": "CRITICO (<5% cobertura)"
   },
   {
@@ -8141,9 +8117,9 @@
     "productos": "GASEOSA SECCO X3LT MANZANA",
     "uxb": 6,
     "sucursal": "Tucumán",
-    "ventas_30dias": 145.33,
+    "ventas_30dias": 145.66,
     "stock_actual": 0,
-    "stock_centro_distribucion": 85,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8167,7 +8143,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 60,
     "stock_actual": 0,
-    "stock_centro_distribucion": 30,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8179,7 +8155,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 35,
+    "stock_centro_distribucion": 27,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8191,7 +8167,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 35,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8203,7 +8179,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 35,
+    "stock_centro_distribucion": 27,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8213,9 +8189,9 @@
     "productos": "GELATINA RAVANA x40g ANANA",
     "uxb": 12,
     "sucursal": "Tucumán",
-    "ventas_30dias": 2.66,
+    "ventas_30dias": 2.75,
     "stock_actual": 0,
-    "stock_centro_distribucion": 70,
+    "stock_centro_distribucion": 60,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8227,7 +8203,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 28,
+    "stock_centro_distribucion": 20,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8263,7 +8239,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0.1,
     "stock_actual": 0,
-    "stock_centro_distribucion": 520,
+    "stock_centro_distribucion": 494,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8455,7 +8431,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0.3,
     "stock_actual": 0,
-    "stock_centro_distribucion": 30.1,
+    "stock_centro_distribucion": 25.1,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8659,7 +8635,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0.16,
     "stock_actual": 0,
-    "stock_centro_distribucion": 10,
+    "stock_centro_distribucion": 8,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8791,7 +8767,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 2070,
+    "stock_centro_distribucion": 1890,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8875,7 +8851,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0.75,
     "stock_actual": 0,
-    "stock_centro_distribucion": 25,
+    "stock_centro_distribucion": 23,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -8887,7 +8863,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 30,
+    "stock_centro_distribucion": 27,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8899,7 +8875,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 0,
     "stock_actual": 0,
-    "stock_centro_distribucion": 25,
+    "stock_centro_distribucion": 22,
     "dias_cobertura_aprox": "NULL",
     "estado": "QUIEBRE"
   },
@@ -8935,7 +8911,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 2.6,
     "stock_actual": 0,
-    "stock_centro_distribucion": 35,
+    "stock_centro_distribucion": 25,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
@@ -9331,7 +9307,7 @@
     "sucursal": "Tucumán",
     "ventas_30dias": 2.33,
     "stock_actual": 0,
-    "stock_centro_distribucion": 144,
+    "stock_centro_distribucion": 139,
     "dias_cobertura_aprox": 0,
     "estado": "QUIEBRE"
   },
